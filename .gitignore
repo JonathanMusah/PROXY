@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# Third-party binaries and large artifacts
+3proxy.zip
+bin64/
+cfg/
+doc/
+authors
+copying
+README
+rus.3ps
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
